@@ -3,6 +3,4 @@ pandas
 numpy
 yfinance
 matplotlib
-seaborn
 pytest
-jupyter

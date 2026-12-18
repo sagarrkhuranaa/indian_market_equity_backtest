@@ -65,5 +65,51 @@ def calculate_average_daily_return(daily_returns):
 
     return daily_returns.mean()
 
+# Calculate skewness of daily returns
+
+def calculate_skewness(daily_returns):
+
+    skewness = daily_returns.skew()
+
+    return skewness
+
+# Calculate kurtosis of daily returns
+
+def calculate_kurtosis(daily_returns):
+
+    kurtosis = daily_returns.kurt()
+
+    return kurtosis
+
+# Calculate total returns
+
+def calculate_total_returns(daily_returns):
+
+    total_returns = (1 + daily_returns).prod() - 1
+
+    return total_returns
 
 
+# Calculate annualised returns
+
+def calculate_annualised_returns(daily_returns, trading_days=252):
+
+    if len(daily_returns) == 0:
+        return np.nan
+
+    total_returns = calculate_total_returns(daily_returns)
+
+    annualised_returns = (
+        (1 + total_returns) ** (trading_days / len(daily_returns))
+    ) - 1
+
+    return annualised_returns
+
+
+# Calculate daily volatility
+
+def calculate_daily_volatility(daily_returns):
+
+    daily_volatility = daily_returns.std()
+
+    return daily_volatility

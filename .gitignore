@@ -1,12 +1,21 @@
-
-.DS_Store
-**/.DS_Store
-
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
 
+# Jupyter
 .ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Pytest
 .pytest_cache/
 
+# Environment variables
 .env
+
+# Raw financial data
+data/raw/
