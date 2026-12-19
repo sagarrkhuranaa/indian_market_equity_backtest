@@ -173,3 +173,11 @@ plt.ylabel("Maximum Drawdown")
 plt.tight_layout()
 plt.savefig("data/processed/maximum_drawdown.png")
 plt.show()
+
+# Save comparative performance report
+
+performance_df.to_csv(
+    "data/processed/comparative_performance.csv"
+)
+
+print("Comparative performance report saved successfully")

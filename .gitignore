@@ -19,3 +19,10 @@ __pycache__/
 
 # Raw financial data
 data/raw/
+# Generated analysis outputs
+data/processed/*.png
+data/processed/backtest_details.csv
+data/processed/backtest_report.csv
+data/processed/correlation_matrix.csv
+data/processed/portfolio_report.csv
+data/processed/portfolio_returns.csv
